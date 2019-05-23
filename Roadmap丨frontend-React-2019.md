@@ -9,6 +9,3 @@
   - Docker
   - Node
   - Mock
-
-- css-bigdata-frontend-V (Vue全家桶)
-- css-bigdata-frontend-B (Bootstrap)
