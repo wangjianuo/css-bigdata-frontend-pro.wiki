@@ -1,4 +1,4 @@
-- css-bigdata-frontend-R (React全家桶)
+- css-bigdata-frontend-react
 
   - React
   - React-router
